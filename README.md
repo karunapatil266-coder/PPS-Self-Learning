@@ -19,20 +19,28 @@ Welcome to my PPS repository! This repository showcases my assignments, practica
 - Apply C programming concepts.
 - Enhance coding and debugging skills.
 
+--------
+
+
 📂 Assignment Portfolio
 
-PPS-Self-Learning :
-
-PPS-Self-Learning
-
+PPS-self-learning
 README.md
 
 assignment1_a.c
+
 assignment1_b.c
+
 assignment1_c.c
-assignment2.c
-assignment3.c
-assignment5.c
+
+assignment 2.c
+
+assignment 3.c
+
+assignment 5.c
+
+
+   ---------
 
 🛠️ Technical Skills
 
