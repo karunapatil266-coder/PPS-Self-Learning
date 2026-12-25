@@ -10,6 +10,7 @@ Welcome to my PPS repository! This repository showcases my assignments, practica
 - Roll No.: 97
 - Branch: Artificial Intelligence and Machine Learning (AIML)
 - Academic Year: 2026–2027
+- git hub :https://github.com/karunapatil266-coder/PPS-Self-Learning.git
 
 🎯 Learning Objectives
 
