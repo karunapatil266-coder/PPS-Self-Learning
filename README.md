@@ -1,59 +1,43 @@
-💻 Programming Through Problem Solving (PPS)
-🚀 Self-Learning Module | Academic Year 2026–2027
+💻 PPS | Programming for Problem Solving
 
-Welcome to my PPS Self-Learning Repository!
+Self-Learning Portfolio · 2026–2027
 
-This repository showcases my learning journey in C Programming, Problem Solving, AI-Assisted Debugging and GitHub.
+Welcome to my PPS repository! This repository showcases my assignments, practical implementations, and learning activities in C programming and problem-solving.
 
----
+👩‍💻 Student Details
 
-👩‍🎓 Student Profile
-
-Details| Information
-Name| Karuna Shivaji Patil
-Roll No.| 97
-Branch| Artificial Intelligence & Machine Learning (AIML)
-Course| Programming Through Problem Solving
-Academic Year| 2026–2027
-
----
-
-📚 Assignment Overview
-
-No.| Assignment| Topic
-01| AI Coding Tutor| Debugging C Programs
-02| File Handling| Reading & Writing Files
-03| File Applications| Multiple Student Records
-04| GitHub| Repository & README
-05| AI Documentation| Code Comments
-
----
+- Name: Karuna Shivaji Patil
+- Roll No.: 97
+- Branch: Artificial Intelligence and Machine Learning (AIML)
+- Academic Year: 2026–2027
 
 🎯 Learning Objectives
 
-- Develop problem-solving skills using C.
-- Understand syntax and logical errors.
-- Learn file handling operations.
-- Explore AI tools for debugging.
-- Understand GitHub and version control.
+- Build strong programming fundamentals.
+- Develop logical and analytical thinking.
+- Apply C programming concepts.
+- Enhance coding and debugging skills.
+
+📂 Assignment Portfolio
+
+- Assignment 1: C Programming
+- Assignment 2: C Programming
+- Assignment 3: C Programming
+- Assignment 4: GitHub Repository
+- Assignment 5: Assignment 5
+- Assignment 6: Assignment 6
+- Assignment 7: Assignment 7
+- Assignment 8: Assignment 8
+
+🛠️ Technical Skills
+
+"C Programming" · 
+"Problem Solving" · 
+"Debugging" · 
+"GitHub"
 
 ---
 
-🛠️ Tools & Technologies
+LEARN • CODE • GROW
 
-- C Programming
-- OnlineGDB
-- ChatGPT
-- GitHub
-- Gemini
----
-
-🌟 My Learning Journey
-
-"Learning today, building tomorrow!"
-
-This repository represents my continuous learning, practice and growth as a first-year engineering student.
-
----
-
-Thank You for Visiting! 💙
+PPS Self-Learning Module | AIML
