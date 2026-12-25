@@ -21,19 +21,18 @@ Welcome to my PPS repository! This repository showcases my assignments, practica
 
 📂 Assignment Portfolio
 
+PPS-Self-Learning :
+
 PPS-Self-Learning
-│
-├── README.md
-│
-├── assignment1_a.c
-├── assignment1_b.c
-├── assignment1_c.c
-│
-├── assignment2.c
-│
-├── assignment3.c
-│
-└── assignment5.c
+
+README.md
+
+assignment1_a.c
+assignment1_b.c
+assignment1_c.c
+assignment2.c
+assignment3.c
+assignment5.c
 
 🛠️ Technical Skills
 
