@@ -4,6 +4,8 @@ Self-Learning Portfolio · 2026–2027
 
 Welcome to my PPS repository! This repository showcases my assignments, practical implementations, and learning activities in C programming and problem-solving.
 
+-------
+
 👩‍💻 Student Details
 
 - Name: Karuna Shivaji Patil
@@ -11,6 +13,8 @@ Welcome to my PPS repository! This repository showcases my assignments, practica
 - Branch: Artificial Intelligence and Machine Learning (AIML)
 - Academic Year: 2026–2027
 - git hub :https://github.com/karunapatil266-coder/PPS-Self-Learning.git
+
+-----------
 
 🎯 Learning Objectives
 
@@ -25,6 +29,7 @@ Welcome to my PPS repository! This repository showcases my assignments, practica
 📂 Assignment Portfolio
 
 PPS-self-learning
+
 README.md
 
 assignment1_a.c
