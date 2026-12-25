@@ -21,14 +21,19 @@ Welcome to my PPS repository! This repository showcases my assignments, practica
 
 📂 Assignment Portfolio
 
-- Assignment 1: C Programming
-- Assignment 2: C Programming
-- Assignment 3: C Programming
-- Assignment 4: GitHub Repository
-- Assignment 5: Assignment 5
-- Assignment 6: Assignment 6
-- Assignment 7: Assignment 7
-- Assignment 8: Assignment 8
+PPS-Self-Learning
+│
+├── README.md
+│
+├── assignment1_a.c
+├── assignment1_b.c
+├── assignment1_c.c
+│
+├── assignment2.c
+│
+├── assignment3.c
+│
+└── assignment5.c
 
 🛠️ Technical Skills
 
