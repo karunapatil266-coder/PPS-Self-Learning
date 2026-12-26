@@ -27,7 +27,7 @@ Welcome to my PPS repository! This repository showcases my assignments, practica
 
 
 ## 📁 Repository Structure
-- `assignment1_a.c` - AI Coding Tutor: Syntax Error Debugging
+- `assignment1_a.c` Assignment 1.a.c- AI Coding Tutor: Syntax Error Debugging
 - `assignment1_b.c` - AI Coding Tutor: Logical Error Debugging
 - `assignment1_c.c` - AI Coding Tutor: Infinite Loop Debugging
 - `assignment2.c` - Basic File I/O (Write & Read `student.txt`)
