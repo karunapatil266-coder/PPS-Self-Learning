@@ -1,4 +1,4 @@
-💻 PPS | Programming for Problem Solving
+##💻 PPS | Programming for Problem Solving
 
 Self-Learning Portfolio · 2026–2027
 
@@ -6,7 +6,7 @@ Welcome to my PPS repository! This repository showcases my assignments, practica
 
 -------
 
-👩‍💻 Student Details
+## 👩‍💻 Student Details
 
 - Name: Karuna Shivaji Patil
 - Roll No.: 97
@@ -16,7 +16,7 @@ Welcome to my PPS repository! This repository showcases my assignments, practica
 
 -----------
 
-🎯 Learning Objectives
+## 🎯 Learning Objectives
 
 - Build strong programming fundamentals.
 - Develop logical and analytical thinking.
@@ -26,36 +26,18 @@ Welcome to my PPS repository! This repository showcases my assignments, practica
 --------
 
 
-📂 Assignment Portfolio
+## 📁 Repository Structure
+- `assignment1_a.c` - AI Coding Tutor: Syntax Error Debugging
+- `assignment1_b.c` - AI Coding Tutor: Logical Error Debugging
+- `assignment1_c.c` - AI Coding Tutor: Infinite Loop Debugging
+- `assignment2.c` - Basic File I/O (Write & Read `student.txt`)
+- `assignment3.c` - Multiple Student Records Handling via Loops (`class_records.txt`)
+- `assignment5.c` - AI Code Documentation & Line-by-Line Comments
+- `README.md` - Student Details & Repository Overview
 
-PPS-self-learning
-
-README.md
-
-assignment1_a.c
-
-assignment1_b.c
-
-assignment1_c.c
-
-assignment 2.c
-
-assignment 3.c
-
-assignment 5.c
 
 
    ---------
 
-🛠️ Technical Skills
-
-"C Programming" · 
-"Problem Solving" · 
-"Debugging" · 
-"GitHub"
-
----
-
-LEARN • CODE • GROW
 
 PPS Self-Learning Module | AIML
